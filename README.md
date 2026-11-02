@@ -41,3 +41,7 @@
 - Day 43: portfolio-assembly
 - Day 44: technical-mock-panels
 - Day 45: captone-defencing
+
+## Documentation
+- [Task Documentation](documentation/TASKS%20DOCUMENTATION.docx)
+
